@@ -1,0 +1,10 @@
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/content.json
+  Cache-Control: no-store
+
+/sw.js
+  Cache-Control: no-cache

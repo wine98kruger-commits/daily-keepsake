@@ -1,0 +1,280 @@
+{
+    "version":  1,
+    "photos":  [
+                   {
+                       "id":  "photo-1",
+                       "src":  "photos/photo-1.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 1",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  null
+                   },
+                   {
+                       "id":  "photo-2",
+                       "src":  "photos/photo-2.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 2",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  null
+                   },
+                   {
+                       "id":  "photo-3",
+                       "src":  "photos/photo-3.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 3",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  {
+                                    "y":  41,
+                                    "x":  61.8
+                                }
+                   },
+                   {
+                       "id":  "photo-4",
+                       "src":  "photos/photo-4.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 4",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  null
+                   },
+                   {
+                       "id":  "photo-5",
+                       "src":  "photos/photo-5.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 5",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  null
+                   },
+                   {
+                       "id":  "photo-6",
+                       "src":  "photos/photo-6.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 6",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  {
+                                    "y":  44.8,
+                                    "x":  32.3
+                                }
+                   },
+                   {
+                       "id":  "photo-7",
+                       "src":  "photos/photo-7.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 7",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  null
+                   },
+                   {
+                       "id":  "photo-8",
+                       "src":  "photos/photo-8.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 8",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  {
+                                    "y":  39.3,
+                                    "x":  41.1
+                                }
+                   },
+                   {
+                       "id":  "photo-9",
+                       "src":  "photos/photo-9.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 9",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  {
+                                    "y":  63.5,
+                                    "x":  63.5
+                                }
+                   },
+                   {
+                       "id":  "photo-10",
+                       "src":  "photos/photo-10.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 10",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  {
+                                    "y":  29.1,
+                                    "x":  47.9
+                                }
+                   },
+                   {
+                       "id":  "photo-11",
+                       "src":  "photos/photo-11.jpeg",
+                       "caption":  "",
+                       "alt":  "Keepsake photograph 11",
+                       "createdAt":  "2026-12-21T10:48:57.0826725Z",
+                       "nose":  {
+                                    "y":  53.3,
+                                    "x":  83.3
+                                }
+                   }
+               ],
+    "messages":  [
+                     {
+                         "id":  "message-001",
+                         "text":  "Just a little reminder that someone is thinking of you today.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-002",
+                         "text":  "Today\u0027s assignment: smile at least once for absolutely no reason.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-003",
+                         "text":  "You are appreciated far more than you probably realise.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-004",
+                         "text":  "Some memories deserve to be opened more than once.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-005",
+                         "text":  "I hope something unexpectedly lovely happens to you today.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-006",
+                         "text":  "If today gets complicated, just remember: snacks first, problems later.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-007",
+                         "text":  "The world is a little brighter because you are in it.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-008",
+                         "text":  "Here\u0027s a little happiness, delivered especially for you.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-009",
+                         "text":  "You don\u0027t have to have everything figured out to enjoy today.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-010",
+                         "text":  "Consider this photograph a tiny hug that fits inside your phone.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-011",
+                         "text":  "May your coffee be delicious and your patience surprisingly strong.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-012",
+                         "text":  "Never underestimate the beauty of an ordinary, peaceful day.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-013",
+                         "text":  "A little kindness can change someone\u0027s entire day. You do that more often than you know.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-014",
+                         "text":  "Today\u0027s weather forecast: a high chance of being appreciated.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-015",
+                         "text":  "Take a deep breath. You deserve a moment that belongs entirely to you.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-016",
+                         "text":  "Life is too short to save all the good biscuits for visitors.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-017",
+                         "text":  "There is something beautiful about being loved exactly as you are.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-018",
+                         "text":  "If smiles were currency, I hope this makes you a little richer.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-019",
+                         "text":  "Even the smallest moments can become the sweetest memories.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-020",
+                         "text":  "You have officially been reminded that you are rather special.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-021",
+                         "text":  "May your day contain more laughter than laundry.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-022",
+                         "text":  "Sometimes the best thing to do is simply enjoy where you are.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-023",
+                         "text":  "Sending you a little sunshine, regardless of what the weather is doing.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-024",
+                         "text":  "Today\u0027s reminder: doing your best is enough. Perfection can wait.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-025",
+                         "text":  "May you find joy in something wonderfully ordinary today.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-026",
+                         "text":  "If you needed an excuse to take a little break, consider this your official permission slip.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-027",
+                         "text":  "Thank you for being someone worth thinking about.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-028",
+                         "text":  "Here\u0027s to good memories, unexpected laughter and the people who make life sweeter.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-029",
+                         "text":  "Whatever today brings, I hope it leaves you with at least one good story.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     },
+                     {
+                         "id":  "message-030",
+                         "text":  "This little surprise exists for one simple reason: you matter.",
+                         "createdAt":  "2026-12-21T11:47:12.4695184Z"
+                     }
+                 ],
+    "signoffs":  [
+                     {
+                         "id":  "signoff-1",
+                         "text":  "With love",
+                         "createdAt":  "2026-12-21T10:00:00Z"
+                     },
+                     {
+                         "id":  "signoff-2",
+                         "text":  "Thinking of you",
+                         "createdAt":  "2026-12-21T10:00:00Z"
+                     },
+                     {
+                         "id":  "signoff-3",
+                         "text":  "A little hug for today",
+                         "createdAt":  "2026-12-21T10:00:00Z"
+                     }
+                 ]
+}
