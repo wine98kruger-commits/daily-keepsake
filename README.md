@@ -1,3 +1,8 @@
+# daily-keepsake
+A personal daily keepsake gift.
+
+---
+
 # Daily Keepsake
 
 A personal, silent daily photo-and-message gift. The app is independent of any
