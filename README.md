@@ -10,8 +10,8 @@ other project.
 
 ## Preview
 From the project root, run `node preview.cjs`, then visit
-`http://localhost:8787`. Add the eight real photos under `public/photos`
-as `photo-1.jpg` through `photo-8.jpg` (actual JPEGs), or adjust the source
+`http://localhost:8787`. Keep the real photographs under `public/photos`
+using unique filenames matching the source
 filenames in `public/content.json` if using PNG or WebP.
 
 - `/?setup=true`: browse photos and tap the dog's nose. Copy the generated
@@ -66,7 +66,7 @@ application code, fonts or icons, increment the shell cache version and
 redeploy; content-only additions do not need a version bump. Local preview
 may still serve a previous shell until the new service worker is active.
 
-Bundled fonts: Noto Sans and Noto Serif (SIL OFL), Open Sans (Apache 2.0).
+Bundled fonts (SIL OFL): Nunito, Caveat, Fraunces, Poppins, Playfair Display and Cormorant Garamond.
 See the license files in `public/fonts`.
 
 ## Deployment
@@ -80,3 +80,20 @@ prevents HTTP caching of the content catalog.
 Keep Git history locally. Use a private remote only if needed. Never commit
 tokens or credentials. Archive the final source and remove temporary zip
 files only after confirming the delivered app and backups work.
+
+
+## Final release and maintenance
+
+- Live site: https://daily-keepsake.netlify.app/
+- 11 photographs, 30 messages and 3 sign-offs.
+- Six dog-nose hotspots.
+- Six background patterns and six daily colour palettes.
+- Six fonts and five silent opening animations.
+- One non-repeating dog saying per dog-photo day.
+
+Edit public/content.json and add new photographs using unique filenames.
+Assign new content unique IDs and current timestamps.
+Commit and push updates to main to trigger Netlify deployment.
+
+The GitHub repository and hosted gift are public.
+Never include confidential information or credentials.
